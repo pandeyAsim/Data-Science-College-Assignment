@@ -18,16 +18,3 @@
 | Techniques | Data cleaning, selection, transformation, mining, and evaluation. | Classification, clustering, regression, association rules, etc. |
 | Output | Useful and interpretable knowledge. | Patterns, rules, and models. |
 
-## 2. Example
-
-Consider a supermarket that wants to understand customer purchasing behavior.
-
-- **KDD:** Collecting transaction data, cleaning it, transforming it, applying mining techniques, and evaluating the results.
-- **Data Mining:** Applying association rule mining to discover that customers who buy bread often buy butter.
-
-## 3. Conclusion
-
-- KDD is the complete process of discovering useful knowledge from data.
-- Data Mining is one of the important steps within the KDD process.
-
-**Remember:** All Data Mining is part of KDD, but KDD is not limited to Data Mining.
