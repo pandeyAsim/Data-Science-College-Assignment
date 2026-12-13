@@ -1,4 +1,12 @@
-# Data Science College Assignment
+# <p align="center">📊 Data Science and Analytics</p>
+
+## 👨‍🎓 Student Details
+
+| **Name**     | Asim Pandey             |
+| :----------- | :---------------------- |
+| **Roll No.** | 231351                  |
+| **Program**  | BE Computer Engineering |
+| **Shift**    | Day                     |
 
 ## About the Repository
 
